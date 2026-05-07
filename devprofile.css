@@ -1,0 +1,75 @@
+.review-box {
+            background-image: linear-gradient(to bottom right, white, grey);
+            padding: 20px;
+            border-radius: 8px;
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .profile-info {
+            display: flex;
+            align-items: center;
+        }
+
+        .avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 12px;
+        }
+
+        .user-name {
+            margin: 0;
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+
+        .Githublink {
+            margin: 0;
+            color: #888;
+            font-size: 0.9em;
+            
+        }
+
+        .roles {
+            color: black;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        a {
+            text-decoration: none;
+        }
+.review-box2 {
+            background-image: linear-gradient(to top left, red, orange);
+            padding: 20px;
+            border-radius: 8px;
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+        }
+        .review-box3 {
+            background-image: linear-gradient(to top right, purple, white);
+            padding: 20px;
+            border-radius: 8px;
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+        }
+        .review-box4 {
+            background-image: linear-gradient(to bottom right, #26f0ec, black);
+            padding: 20px;
+            border-radius: 8px;
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+        }
+
+        table {
+            margin-left: auto;
+            margin-right: auto;
+        }

@@ -1,0 +1,33 @@
+  body {
+    font-family: sans-serif;
+    background-image: url('GreenhouseAssets/mainbackground.jpg');
+    background-repeat: no-repeat;
+    background-size: 100%;
+  }
+
+  p,
+  h2,
+  h1 {
+    color: white;
+    font-family: sans-serif;
+  }
+
+  h3 {
+    color: white;
+    text-shadow:
+      -1px -1px 0 purple,
+      1px -1px 0 purple,
+      -1px 1px 0 #9a60f8,
+      1px 1px 0 #9654cc;
+    font-size: 35px;
+    text-align: center;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  .navbarItem {
+    padding-left: 50px;
+    padding-right: 50px;
+  }

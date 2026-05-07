@@ -1,0 +1,169 @@
+<html>
+
+<head>
+  <title>Plants</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="slides.css">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .column1 {
+      float: left;
+      margin-left: 150px;
+      width: 33.33%;
+      padding: 10px;
+      border-color: purple;
+      border-style: solid;
+      border-radius: 10px;
+    }
+
+    .column2 {
+      float: right;
+      margin-right: 150px;
+      width: 33.33%;
+      padding: 10px;
+      border-color: purple;
+      border-style: solid;
+      border-radius: 10px;
+    }
+
+
+    .row:after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    p {
+      text-align: center;
+    }
+
+    img {
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div
+    style="background-color: 
+#CBC3E3; color: white; padding: 20px; max-width: 90%; margin: auto; border-radius: 10px; border-color: purple; border-style: solid;">
+    <style>
+      a:link {
+        color: green;
+        background-color: transparent;
+
+      }
+
+      a:visited {
+        color: Green;
+        background-color: transparent;
+
+      }
+
+      a:hover {
+        color: purple;
+        background-color: transparent;
+
+      }
+
+      a:active {
+        color: purple;
+        background-color: transparent;
+        text-decoration: underline;
+      }
+    </style>
+
+    <img src="GreenhouseAssets/MTBulldog.png" alt="Monty Tech Logo" class="logo" height="50px" width="50px">
+    <a href="index.html" class="navbarItem"> Home Page </a>
+    <a href="Pricingpage.html" class="navbarItem"> Plant Products</a>
+    <a href="masonry.html" class="navbarItem"> Masonry Products</a>
+    <a href="devpage.html" class="navbarItem"> Developer Credits</a>
+
+  </div>
+
+
+  <h3>Monty Tech Greenhouse Plants and Pricing</h3 style="color: white;">
+
+  <div class="row" style="margin-left: auto; ">
+    <div class="column1" style="background-color:#44a081; max-width: 90%; text-align: center;">
+      <h2>4" Pots</h2 style="color: white;">
+      <!-- Slideshow container -->
+      <div class="slideshow-container">
+
+        <!-- Full-width images with number and caption text -->
+        <div class="mySlides1 fade">
+
+          <img src="GreenhouseAssets/Calibrachoa-Bloomtastic-Yellow1.jpg" width="300px" height="300px">
+
+        </div>
+
+        <div class="mySlides1 fade">
+
+          <img src="GreenhouseAssets/Petunia-Capella-Series-Capella-Coral.jpg" width="300px" height="300px">
+
+        </div>
+
+        <div class="mySlides1 fade">
+
+          <img src="GreenhouseAssets/Lobelia-Hot-water-blue.jpg" width="300px" height="300px">
+
+        </div>
+
+        <!-- Next and previous buttons -->
+        <a class="prev" onclick="plusSlides(-1,0)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1,0)">&#10095;</a>
+      </div>
+      <br>
+      <p>$3.00*</p style="color: white;">
+    </div>
+    <div class="column2" style="background-color:#44a081; max-width: 90%; padding-left: auto; text-align: center;">
+      <h2>Hanging Basket Plants</h2 style=" color: white;">
+      <!-- Slideshow container -->
+      <div class="slideshow-container">
+
+        <!-- Full-width images with number and caption text -->
+        <div class="mySlides2 fade">
+
+          <img src="GreenhouseAssets/hangingplant1.jpg" width="300px" height="300px">
+
+        </div>
+
+        <div class="mySlides2 fade">
+
+          <img src="GreenhouseAssets/hangingplant2.jpg" width="300px" height="300px">
+
+        </div>
+
+        <div class="mySlides2 fade">
+
+          <img src="GreenhouseAssets/hangingplant3.jpg" width="300px" height="300px">
+
+        </div>
+
+        <!-- Next and previous buttons -->
+        <a class="prev" onclick="plusSlides(-1,1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1,1)">&#10095;</a>
+      </div>
+      <br>
+      <p>$25.00*</p style="color: white;">
+    </div>
+  </div>
+  <p style="color: white;"> Made by IT students IN MONTY TECH 2026. *Prices <b>DO NOT</b> include taxes.</p>
+  <script src="slides.js"></script>
+</body>
+
+</html>
